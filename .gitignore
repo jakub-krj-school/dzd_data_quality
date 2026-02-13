@@ -1,0 +1,5 @@
+.venv*
+*.pyc
+*.csv
+*.db
+!data/sample_batch/sample_batch.csv
